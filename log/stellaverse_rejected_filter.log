@@ -5791,3 +5791,82 @@ urllib.error.HTTPError: HTTP Error 403: Forbidden
 2026-11-22 19:29:30,318 [INFO] 保存完了: /home/runner/work/stellaverse-rejected/stellaverse-rejected/docs/dpst/score.json (合計 41 要素)
 2026-11-22 19:29:30,318 [INFO] --- 処理完了: table=dpst ---
 2026-11-22 19:29:30,319 [INFO] 全テーブル処理が終了しました
+2026-11-29 20:25:07,807 [INFO] 全テーブル処理を開始します
+2026-11-29 20:25:07,807 [INFO] --- 処理開始: table=st ---
+2026-11-29 20:25:07,807 [INFO] ダウンロード: https://stellabms.xyz/st/score_sub.json (試行 1/3)
+2026-11-29 20:25:09,060 [INFO] 取得成功: https://stellabms.xyz/st/score_sub.json -> 3364 要素
+2026-11-29 20:25:09,060 [INFO] ダウンロード: https://stellabms.xyz/st/score.json (試行 1/3)
+2026-11-29 20:25:09,433 [INFO] 取得成功: https://stellabms.xyz/st/score.json -> 2447 要素
+2026-11-29 20:25:09,434 [INFO] ダウンロード: https://stellabms.xyz/st/score_vote.json (試行 1/3)
+2026-11-29 20:25:09,965 [INFO] 取得成功: https://stellabms.xyz/st/score_vote.json -> 61 要素
+2026-11-29 20:25:09,965 [INFO] st: 除外対象 md5 数 = 2508
+2026-11-29 20:25:09,966 [INFO] フィルタ結果: 元 3364 要素, 除外 2508 要素, 残存 856 要素
+2026-11-29 20:25:09,971 [INFO] 保存完了: /home/runner/work/stellaverse-rejected/stellaverse-rejected/docs/st/score.json (合計 856 要素)
+2026-11-29 20:25:09,971 [INFO] --- 処理完了: table=st ---
+2026-11-29 20:25:09,972 [INFO] --- 処理開始: table=sl ---
+2026-11-29 20:25:09,972 [INFO] ダウンロード: https://stellabms.xyz/sl/score_sub.json (試行 1/3)
+2026-11-29 20:25:10,853 [INFO] 取得成功: https://stellabms.xyz/sl/score_sub.json -> 4158 要素
+2026-11-29 20:25:10,853 [INFO] ダウンロード: https://stellabms.xyz/sl/score.json (試行 1/3)
+2026-11-29 20:25:11,191 [INFO] 取得成功: https://stellabms.xyz/sl/score.json -> 2584 要素
+2026-11-29 20:25:11,191 [INFO] ダウンロード: https://stellabms.xyz/sl/score_vote.json (試行 1/3)
+2026-11-29 20:25:11,415 [INFO] 取得成功: https://stellabms.xyz/sl/score_vote.json -> 52 要素
+2026-11-29 20:25:11,415 [INFO] sl: 除外対象 md5 数 = 2636
+2026-11-29 20:25:11,416 [INFO] フィルタ結果: 元 4158 要素, 除外 2636 要素, 残存 1522 要素
+2026-11-29 20:25:11,425 [INFO] 保存完了: /home/runner/work/stellaverse-rejected/stellaverse-rejected/docs/sl/score.json (合計 1522 要素)
+2026-11-29 20:25:11,425 [INFO] --- 処理完了: table=sl ---
+2026-11-29 20:25:11,426 [INFO] --- 処理開始: table=sr ---
+2026-11-29 20:25:11,426 [INFO] ダウンロード: https://stellabms.xyz/sr/score_sub.json (試行 1/3)
+2026-11-29 20:25:11,671 [INFO] 取得成功: https://stellabms.xyz/sr/score_sub.json -> 1017 要素
+2026-11-29 20:25:11,672 [INFO] ダウンロード: https://stellabms.xyz/sr/score.json (試行 1/3)
+2026-11-29 20:25:11,919 [INFO] 取得成功: https://stellabms.xyz/sr/score.json -> 955 要素
+2026-11-29 20:25:11,919 [INFO] ダウンロード: https://stellabms.xyz/sr/score_vote.json (試行 1/3)
+2026-11-29 20:25:12,125 [INFO] 取得成功: https://stellabms.xyz/sr/score_vote.json -> 31 要素
+2026-11-29 20:25:12,125 [INFO] sr: 除外対象 md5 数 = 986
+2026-11-29 20:25:12,126 [INFO] フィルタ結果: 元 1017 要素, 除外 986 要素, 残存 31 要素
+2026-11-29 20:25:12,126 [INFO] 保存完了: /home/runner/work/stellaverse-rejected/stellaverse-rejected/docs/sr/score.json (合計 31 要素)
+2026-11-29 20:25:12,126 [INFO] --- 処理完了: table=sr ---
+2026-11-29 20:25:12,126 [INFO] --- 処理開始: table=sn ---
+2026-11-29 20:25:12,127 [INFO] ダウンロード: https://stellabms.xyz/sn/score_sub.json (試行 1/3)
+2026-11-29 20:25:12,346 [INFO] 取得成功: https://stellabms.xyz/sn/score_sub.json -> 181 要素
+2026-11-29 20:25:12,346 [INFO] ダウンロード: https://stellabms.xyz/sn/score.json (試行 1/3)
+2026-11-29 20:25:12,559 [INFO] 取得成功: https://stellabms.xyz/sn/score.json -> 137 要素
+2026-11-29 20:25:12,559 [INFO] ダウンロード: https://stellabms.xyz/sn/score_vote.json (試行 1/3)
+2026-11-29 20:25:12,780 [INFO] 取得成功: https://stellabms.xyz/sn/score_vote.json -> 6 要素
+2026-11-29 20:25:12,780 [INFO] sn: 除外対象 md5 数 = 143
+2026-11-29 20:25:12,780 [INFO] フィルタ結果: 元 181 要素, 除外 143 要素, 残存 38 要素
+2026-11-29 20:25:12,781 [INFO] 保存完了: /home/runner/work/stellaverse-rejected/stellaverse-rejected/docs/sn/score.json (合計 38 要素)
+2026-11-29 20:25:12,781 [INFO] --- 処理完了: table=sn ---
+2026-11-29 20:25:12,781 [INFO] --- 処理開始: table=so ---
+2026-11-29 20:25:12,781 [INFO] ダウンロード: https://stellabms.xyz/so/score_sub.json (試行 1/3)
+2026-11-29 20:25:13,037 [INFO] 取得成功: https://stellabms.xyz/so/score_sub.json -> 453 要素
+2026-11-29 20:25:13,037 [INFO] ダウンロード: https://stellabms.xyz/so/score.json (試行 1/3)
+2026-11-29 20:25:13,263 [INFO] 取得成功: https://stellabms.xyz/so/score.json -> 332 要素
+2026-11-29 20:25:13,264 [INFO] ダウンロード: https://stellabms.xyz/so/score_vote.json (試行 1/3)
+2026-11-29 20:25:13,477 [INFO] 取得成功: https://stellabms.xyz/so/score_vote.json -> 14 要素
+2026-11-29 20:25:13,477 [INFO] so: 除外対象 md5 数 = 346
+2026-11-29 20:25:13,477 [INFO] フィルタ結果: 元 453 要素, 除外 346 要素, 残存 107 要素
+2026-11-29 20:25:13,478 [INFO] 保存完了: /home/runner/work/stellaverse-rejected/stellaverse-rejected/docs/so/score.json (合計 107 要素)
+2026-11-29 20:25:13,478 [INFO] --- 処理完了: table=so ---
+2026-11-29 20:25:13,478 [INFO] --- 処理開始: table=dp ---
+2026-11-29 20:25:13,478 [INFO] ダウンロード: https://stellabms.xyz/dp/score_sub.json (試行 1/3)
+2026-11-29 20:25:13,729 [INFO] 取得成功: https://stellabms.xyz/dp/score_sub.json -> 1008 要素
+2026-11-29 20:25:13,729 [INFO] ダウンロード: https://stellabms.xyz/dp/score.json (試行 1/3)
+2026-11-29 20:25:13,975 [INFO] 取得成功: https://stellabms.xyz/dp/score.json -> 766 要素
+2026-11-29 20:25:13,975 [INFO] ダウンロード: https://stellabms.xyz/dp/score_vote.json (試行 1/3)
+2026-11-29 20:25:14,162 [INFO] 取得成功: https://stellabms.xyz/dp/score_vote.json -> 2 要素
+2026-11-29 20:25:14,162 [INFO] dp: 除外対象 md5 数 = 768
+2026-11-29 20:25:14,162 [INFO] フィルタ結果: 元 1008 要素, 除外 768 要素, 残存 240 要素
+2026-11-29 20:25:14,164 [INFO] 保存完了: /home/runner/work/stellaverse-rejected/stellaverse-rejected/docs/dp/score.json (合計 240 要素)
+2026-11-29 20:25:14,164 [INFO] --- 処理完了: table=dp ---
+2026-11-29 20:25:14,165 [INFO] --- 処理開始: table=dpst ---
+2026-11-29 20:25:14,165 [INFO] ダウンロード: https://stellabms.xyz/dpst/score_sub.json (試行 1/3)
+2026-11-29 20:25:14,374 [INFO] 取得成功: https://stellabms.xyz/dpst/score_sub.json -> 198 要素
+2026-11-29 20:25:14,374 [INFO] ダウンロード: https://stellabms.xyz/dpst/score.json (試行 1/3)
+2026-11-29 20:25:14,567 [INFO] 取得成功: https://stellabms.xyz/dpst/score.json -> 157 要素
+2026-11-29 20:25:14,568 [INFO] ダウンロード: https://stellabms.xyz/dpst/score_vote.json (試行 1/3)
+2026-11-29 20:25:14,760 [INFO] 取得成功: https://stellabms.xyz/dpst/score_vote.json -> 0 要素
+2026-11-29 20:25:14,760 [INFO] dpst: 除外対象 md5 数 = 157
+2026-11-29 20:25:14,760 [INFO] フィルタ結果: 元 198 要素, 除外 157 要素, 残存 41 要素
+2026-11-29 20:25:14,762 [INFO] 保存完了: /home/runner/work/stellaverse-rejected/stellaverse-rejected/docs/dpst/score.json (合計 41 要素)
+2026-11-29 20:25:14,762 [INFO] --- 処理完了: table=dpst ---
+2026-11-29 20:25:14,762 [INFO] 全テーブル処理が終了しました
