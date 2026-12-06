@@ -280,6 +280,26 @@
     "level": "8"
   },
   {
+    "id": 10221,
+    "title": "Reso*nyan*ce Fever [お探しの差分はこちらで間違いありません]",
+    "artist": "かたぎり illust:YuleOz / obj:京都306",
+    "md5": "2b267167108d9c1f04015748bc32cb93",
+    "sha256": "61da7d0c18e053a34751604eac77d729007ddc799b2ba4f7a1253b920d3aa69d",
+    "url": "https://manbow.nothing.sh/event/event.cgi?action=More_def&num=566&event=110",
+    "url_diff": "https://bms.hexlataia.xyz/mirror/gnqg-upload/00396.zip",
+    "level": "8"
+  },
+  {
+    "id": 10206,
+    "title": "T.S : Terminal Strike.....",
+    "artist": "Kinato",
+    "md5": "ef97b17529147f22f5b2ba00d3ae205b",
+    "sha256": "02892ff16677ff9d3ed783f69c142b245ef45eb2229317ab5d48bac35bb71c66",
+    "url": "https://drive.google.com/file/d/1wE4MWnLeZf3I6neXZF1RFZXcodxyM1Sk/view?usp=drive_link",
+    "url_diff": "https://drive.google.com/file/d/1wE4MWnLeZf3I6neXZF1RFZXcodxyM1Sk/view?usp=drive_link",
+    "level": "8"
+  },
+  {
     "id": 10119,
     "title": "x-Aria (confuse)",
     "artist": "ridis /obj:月門",

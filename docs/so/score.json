@@ -21,11 +21,11 @@
   },
   {
     "id": 8174,
-    "title": "determination",
-    "artist": "taqumi",
     "md5": "ae5239afa2277fd152e4fa775bb6badf",
     "sha256": "8ec26a1f5fd99c42922b5d7fb53a6d16b70d59a7ca9d6aa937a5c0baa5ab0693",
-    "url": "https://bmsdrive.zris.work/BeMusicSeeker%20difficulty%20tables%20BMS%20PACK/BeMusicSeeker%20difficulty%20tables%20BMS%20PACK%20ver.201225/determination.rar?from=search",
+    "title": "determination",
+    "artist": "taqumi",
+    "url": "https://web.archive.org/web/20130408041343/http://music-side.com/bms/determination.zip",
     "url_diff": "",
     "level": "0"
   },
@@ -190,6 +190,16 @@
     "level": "1"
   },
   {
+    "id": 10407,
+    "title": "The Saru Paradice",
+    "artist": "Marmoset",
+    "md5": "ad493421fa94678fcdfc5494ce92f2e1",
+    "sha256": "55f7b352946465e5b9ce1530c52158b1581ab8f256babc0cfc9800d18e1d0d63",
+    "url": "https://venue.bmssearch.net/bmsshuin3/39",
+    "url_diff": "",
+    "level": "1"
+  },
+  {
     "id": 6020,
     "md5": "bbeef24b697ef58a50006502674b8ded",
     "sha256": "bb30c0700a7c35156d28a0ef793cf8ed6a9b9428029a7a0e09a663a389e31ad2",
@@ -316,6 +326,16 @@
     "md5": "e125cd94da508390dbec1f1c7acd7017",
     "sha256": "933cb46d6ea60fe80ee2b4a7377f4bdb0f4ca39f4cff17fd9be7eac9eff7932a",
     "url": "http://manbow.nothing.sh/event/event.cgi?action=More_def&num=32&event=133",
+    "url_diff": "",
+    "level": "3"
+  },
+  {
+    "id": 10440,
+    "title": "From Highest HEAVEN [Lunatic]",
+    "artist": "Remixed by iROH",
+    "md5": "28c82f3b615086bd9261e8bc2e85ef56",
+    "sha256": "ca6bb007a723360bba268e89e81bbc767bec90a6646641833e128b9dfa3ae333",
+    "url": "http://uploader.bms.ms/data/iroh_from_highest_heaven_LQ.zip",
     "url_diff": "",
     "level": "3"
   },
@@ -460,6 +480,16 @@
     "level": "4"
   },
   {
+    "id": 10414,
+    "title": "ハローワールド -ハロワ7年目-",
+    "artist": "koushirou（卑屈P）- obj:ゆゆゆ！",
+    "md5": "710a548a21ce2906b8a8bd34b0257578",
+    "sha256": "3be422ee630175f874826544b27c20be12310395a3ca6faf5db51efcc3f265a0",
+    "url": "http://jirai8.web.fc2.com/music/hello_world.zip",
+    "url_diff": "http://yuyuyu.soudesune.net/hellowork.zip",
+    "level": "4"
+  },
+  {
     "id": 9766,
     "md5": "761fc836f4cfffc2b8254d353971493f",
     "sha256": "a63dbdaa7b3f0309cab459332743945d380b37a00c44014c6c2d0f4adcf767f9",
@@ -477,6 +507,16 @@
     "artist": "CRUNCH + A.I. Junko / arranged by sumomo VS Johnny",
     "url": "http://manbow.nothing.sh/event/event.cgi?action=More_def&num=99&event=133",
     "url_diff": "",
+    "level": "4"
+  },
+  {
+    "id": 10398,
+    "title": "追想 (endless luv mix) [SPA]",
+    "artist": "Ｃｒｅｓ OBJ:KLOC",
+    "md5": "de1032b8e60c3239cd68afc613ea47dd",
+    "sha256": "6d5724440fc4d2229450259308d281747a9a7d830219aafe496d6514d34c4b33",
+    "url": "http://web.archive.org/web/20020613004604/isweb41.infoseek.co.jp/art/milue/bms_pcg.html",
+    "url_diff": "https://web.archive.org/web/20250623091724/http://o6oo9oo6o.web.fc2.com/bms/zip/tuisou.zip",
     "level": "4"
   },
   {
@@ -640,6 +680,16 @@
     "level": "6"
   },
   {
+    "id": 10499,
+    "title": "MAdEaR MAdEaR (BMS edit) [SP ANOTHER]",
+    "artist": "org.SLAVE.V-V-R bms:大魔女",
+    "md5": "e00b0edd278a677a6ccac96813c4836b",
+    "sha256": "0373ad8f49549bbba31b18a124b268ca51a481afc466016bbf5ee092a345b9d1",
+    "url": "https://www.dropbox.com/scl/fi/dw5xz3rxxfgjj1422iurn/_MAdEar-MAdEar_bms_1.0.zip?rlkey=d2ztj8vuwp91h79dmadaavz9d&st=tx7zpm36&dl=1",
+    "url_diff": "",
+    "level": "6"
+  },
+  {
     "id": 7354,
     "title": "Missing Banquet -SP AMETHER-",
     "artist": "U2 Remixed by rider / obj:AMERIA",
@@ -680,6 +730,16 @@
     "level": "6"
   },
   {
+    "id": 3112,
+    "md5": "bed8c515b04d9fa79d19d51a57890a28",
+    "sha256": "70c9d0753d34385e9da19e9a2b9c6ea52e640d4b0d17d21213b3b732793ab415",
+    "title": "さいこ゛のたたかい /たひ゛のおわり [7Key Another]",
+    "artist": "xyst (BGI Mirexi_K)",
+    "url": "http://manbow.nothing.sh/event/event.cgi?action=More_def&num=557&event=110",
+    "url_diff": "",
+    "level": "6"
+  },
+  {
     "id": 7382,
     "title": "マジカル縦連打",
     "artist": "源屋feat.ユスラ　/obj：自重しないJLS",
@@ -707,6 +767,16 @@
     "sha256": "e078704c6649f7b90965436134be146eec87f602d041f278f795a5f73d2ba88d",
     "url": "https://web.archive.org/web/20151021051232/http://page.freett.com/mikoko",
     "url_diff": "http://flowermaster.web.fc2.com/",
+    "level": "7"
+  },
+  {
+    "id": 10238,
+    "title": "Eureka [7INSANE]",
+    "artist": "sasakure.UK x ArmyTom  w/z Bitplane Movie:pam x HDLV",
+    "md5": "22b4805274dfb018ec3dd2ba076ef80d",
+    "sha256": "cd239001fb45e032a30de175b5e1e197c467054e89b9b967fca55a84a785cbba",
+    "url": "https://manbow.nothing.sh/event/event.cgi?action=More_def&num=423&event=146",
+    "url_diff": "",
     "level": "7"
   },
   {
@@ -906,6 +976,16 @@
     "title": "LEVEL-DOWN [SP ANOTHER]",
     "artist": "II-L",
     "url": "https://dropbox.com/s/lzauu5xvpqm4i32/[II-L]%20LEVEL-DOWN.zip?dl=1",
+    "url_diff": "",
+    "level": "10"
+  },
+  {
+    "id": 10353,
+    "title": "MESMERA [SP HYPER]",
+    "artist": "qfeileadh + 空読無 白眼 obj:saaa",
+    "md5": "bae8c1d74a0e9ee020ebeb4c80d62ef0",
+    "sha256": "9eee0b33f4408117db96bf49255a85f9a828c6f935e31c63b2ae2394680b2827",
+    "url": "https://manbow.nothing.sh/event/event.cgi?action=More_def&num=283&event=140",
     "url_diff": "",
     "level": "10"
   },

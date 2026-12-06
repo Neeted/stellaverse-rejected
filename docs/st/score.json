@@ -2750,6 +2750,16 @@
     "level": "2"
   },
   {
+    "id": 10327,
+    "title": "HI-TENSION みすちー☆ (･∀･)",
+    "artist": "ZUN(Arr.sun3)/さ",
+    "md5": "4c8b99314283758ef6943674040a188b",
+    "sha256": "f01fd3c4d16a1149d68bc039e676a4a12bb52ec618e3b969feb6bd8b4ce8527f",
+    "url": "https://drive.google.com/file/d/111JjiZOvNuuI-8fCT2S6yMvDLV3VpBU8/view?usp=drive_link",
+    "url_diff": "https://web.archive.org/web/20181017230753/http://sabosabun.tank.jp/",
+    "level": "2"
+  },
+  {
     "id": 988,
     "md5": "8bcd4ae8622a1d54957488025921286c",
     "sha256": "93d9efc7b730e5ddfd836c27816b7d660c7b358d8f24fe01744522632cca86a3",
@@ -3207,6 +3217,16 @@
     "artist": "BACO BGA:石王マサト obj:mfmf",
     "url": "https://web.archive.org/web/20100703133334/http://www5.pf-x.net/~boxism-8500/bms/OO_busterspark_OGG.rar",
     "url_diff": "",
+    "level": "2"
+  },
+  {
+    "id": 10458,
+    "title": "★SweeT DiscoverY★ (GOD)",
+    "artist": "chocolate max / black train",
+    "md5": "fa005dc25e137d10904c272563a6c6ee",
+    "sha256": "56019235acaed9aec94ce686914833c6bddff060d538625365a728219dfee320",
+    "url": "https://mega.nz/folder/FNFDCQaT#wfv-iI4UuSIaGpP0oFZdtQ/file/RZ9XEIQI",
+    "url_diff": "https://darksabun.club/mirror/absolute/uploader/up0373.zip",
     "level": "2"
   },
   {
@@ -6830,6 +6850,16 @@
     "level": "6"
   },
   {
+    "id": 10450,
+    "title": "Time files [UNHAPPY]",
+    "artist": "xi",
+    "md5": "3af3b4962bd60e27e9c7f92743a28e07",
+    "sha256": "12a39259e3390672dcb89b26c7c35ef9cc3d778dd374c06afb7f62736d17dffd",
+    "url": "https://drive.google.com/file/d/1avKb6IDyCXk7h44Wm3XeUwqajeCXqkvv/view?usp=drive_link",
+    "url_diff": "https://darksabun.club/mirror/absolute/uploader/up2041.zip",
+    "level": "6"
+  },
+  {
     "id": 97,
     "md5": "991f47382511a456463a784c476ba669",
     "sha256": "b03f55fa738db8bac3ac94133d4c2ac232f636ff892a28898b9b447ec5e52b8a",
@@ -7630,6 +7660,16 @@
     "level": "8"
   },
   {
+    "id": 10211,
+    "title": "ロッカー -強-",
+    "artist": "ATEMAK / `o'",
+    "md5": "6d7e5218610faaf16c331e82408463d5",
+    "sha256": "fd0721987fd4b234a2d3e7f52b311145f43b67636bb875ecfbb051f4af01e187",
+    "url": "https://leucine.web.fc2.com/",
+    "url_diff": "https://onmacodayo.web.fc2.com/0117/locker_jikyougoutaosu.bms",
+    "level": "8"
+  },
+  {
     "id": 10108,
     "title": "人形楽団　 ～ Puppet Ensemble ・∀・ ～",
     "artist": "Yu^ta",
@@ -8070,6 +8110,16 @@
     "level": "10"
   },
   {
+    "id": 10218,
+    "title": "Aeventyr [///]",
+    "artist": "Grand Thaw obj tyrcs",
+    "md5": "422a69e355f6747e93f8cc4f4c4f10de",
+    "sha256": "ea810d5220fcacfc7297f938cd8b5d05b001350ccfed73b622a4626023ca10c5",
+    "url": "https://web.archive.org/web/20230103155750fw_/http://www5f.biglobe.ne.jp/~careless/bmsr.html",
+    "url_diff": "https://stellabms.xyz/upload/879",
+    "level": "10"
+  },
+  {
     "id": 893,
     "md5": "98c9303878240de1c56295f8f6e8c6af",
     "sha256": "a9444d8bbbe2da17aecdde21235f5a1ec2460c5d690f1415d7e1816111dfcc64",
@@ -8330,6 +8380,16 @@
     "level": "11"
   },
   {
+    "id": 10216,
+    "title": "Leonids -Dust trail-",
+    "artist": "horoscope / selene.",
+    "md5": "9defcaf9e6338950fb8d32bad694de38",
+    "sha256": "093208f2f709cafd654a29024cd2d15a14fde03a61c0d3b207f6e656365914eb",
+    "url": "https://nekokan.dyndns.info/~pmcc/pmcc2/index.html",
+    "url_diff": "https://bms.hexlataia.xyz/mirror/gnqg-upload/01725.zip",
+    "level": "11"
+  },
+  {
     "id": 10156,
     "title": "Magical Love Words [フィジカル全認識]",
     "artist": "源屋feat.ユスラ obj:trainer vs 横認識できないんちゅ",
@@ -8367,6 +8427,16 @@
     "artist": "Frums/UnK-now/37X",
     "url": "http://manbow.nothing.sh/event/event.cgi?action=More_def&num=336&event=123",
     "url_diff": "http://sagena.harisen.jp/hyou.html",
+    "level": "11"
+  },
+  {
+    "id": 10215,
+    "title": "polylattice [delaylattice+]",
+    "artist": "nitro / obj:mezna",
+    "md5": "82cd9066785deed8d81f87f0de217043",
+    "sha256": "0ed0fa50472b1a2cef422cf1ebb639aa0ead4ec8cbd726b3c0c700de4615c1e3",
+    "url": "https://manbow.nothing.sh/event/event.cgi?action=More_def&num=258&event=116",
+    "url_diff": "https://bms.hexlataia.xyz/mirror/gnqg-upload/01829.zip",
     "level": "11"
   },
   {
